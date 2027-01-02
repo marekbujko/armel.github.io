@@ -332,6 +332,7 @@ window.UVSTUDIO_LOCALES.fr = {
   "tk11SlotRuns": "la radio utilise le slot {0}, où doit revenir l’image de démarrage d’origine. Démarrez le slot M depuis la radio, puis recommencez. Rien n’a été effacé.",
   "tk11NoFactoryData": "il manque à ce {0} les données d’usine dont son programme d’origine a besoin : avec lui, la radio ne répondrait plus. Rien n’a été modifié et Fusion reste en place.",
   "tk11Experimental": "La prise en charge du TK11 est expérimentale et n’a été testée qu’avec les bootloaders 5.x et 6.x. Je comprends que cette opération peut rendre ma radio inutilisable et je la réalise sous ma propre responsabilité.",
+  "tk11ExperimentalFlash": "La prise en charge du TK11 est expérimentale et n’a été testée qu’avec les bootloaders 4.00.03, 5.x et 6.x. Je comprends que cette opération peut rendre ma radio inutilisable et je la réalise sous ma propre responsabilité.",
   "fwAssetsImageDone": "Image du firmware programmée. Ne débranchez pas le câble : ses assets doivent encore être écrits.",
   "fwAssetsWaitRadio": "Attente du nouveau firmware (redémarrez la radio normalement si elle ne le fait pas d’elle-même) : ses assets seront écrits automatiquement...",
   "fwAssetsReconnect": "Assets pas encore écrits : allumez la radio normalement, puis cliquez sur « Installer les assets du firmware ».",

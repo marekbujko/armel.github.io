@@ -332,6 +332,7 @@ window.UVSTUDIO_LOCALES.nl = {
   "tk11SlotRuns": "de radio gebruikt slot {0}, waar de originele opstartafbeelding terugkomt. Start slot M op de radio en probeer opnieuw. Er is niets gewist.",
   "tk11NoFactoryData": "deze {0} mist de fabrieksgegevens die het originele programma nodig heeft: daarmee zou de radio niet meer reageren. Er is niets gewijzigd en Fusion blijft geïnstalleerd.",
   "tk11Experimental": "De ondersteuning van de TK11 is experimenteel en is alleen getest met de bootloaders 5.x en 6.x. Ik begrijp dat deze bewerking mijn radio onbruikbaar kan maken en voer haar op eigen verantwoordelijkheid uit.",
+  "tk11ExperimentalFlash": "De ondersteuning van de TK11 is experimenteel en is alleen getest met de bootloaders 4.00.03, 5.x en 6.x. Ik begrijp dat deze bewerking mijn radio onbruikbaar kan maken en voer haar op eigen verantwoordelijkheid uit.",
   "fwAssetsImageDone": "Firmware-image geprogrammeerd. Koppel de kabel niet los: de assets moeten nog worden geschreven.",
   "fwAssetsWaitRadio": "Wachten op de nieuwe firmware (start de radio normaal opnieuw als dat niet vanzelf gebeurt): de assets worden automatisch geschreven...",
   "fwAssetsReconnect": "Assets nog niet geschreven: zet de radio normaal aan en klik daarna op \"Firmware-assets installeren\".",

@@ -332,6 +332,7 @@ window.UVSTUDIO_LOCALES.de = {
   "tk11SlotRuns": "das Funkgerät nutzt Slot {0}, wohin das originale Startbild zurückkommt. Starte Slot M am Funkgerät und wiederhole den Vorgang. Es wurde nichts gelöscht.",
   "tk11NoFactoryData": "Diesem {0} fehlen die Werksdaten, die sein Originalprogramm braucht: Damit würde das Funkgerät nicht mehr reagieren. Es wurde nichts geändert, Fusion bleibt installiert.",
   "tk11Experimental": "Die Unterstützung des TK11 ist experimentell und wurde nur mit den Bootloadern 5.x und 6.x getestet. Mir ist bewusst, dass mein Funkgerät durch diesen Vorgang unbrauchbar werden kann, und ich führe ihn auf eigene Verantwortung durch.",
+  "tk11ExperimentalFlash": "Die Unterstützung des TK11 ist experimentell und wurde nur mit den Bootloadern 4.00.03, 5.x und 6.x getestet. Mir ist bewusst, dass mein Funkgerät durch diesen Vorgang unbrauchbar werden kann, und ich führe ihn auf eigene Verantwortung durch.",
   "fwAssetsImageDone": "Firmware-Image programmiert. Kabel nicht abziehen: Die Assets müssen noch geschrieben werden.",
   "fwAssetsWaitRadio": "Warte auf die neue Firmware (Funkgerät normal neu starten, falls es das nicht selbst tut): Ihre Assets werden automatisch geschrieben...",
   "fwAssetsReconnect": "Assets noch nicht geschrieben: Funkgerät normal einschalten, dann auf „Firmware-Assets installieren“ klicken.",
